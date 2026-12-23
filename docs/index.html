@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehdi Hamiche · Ingénieur intégration MuleSoft</title>
+<meta name="claude:search" content="Portfolio personnel d'un ingénieur intégration MuleSoft : page d'ouverture où un câble fait passer une fiche client d'un logiciel à l'autre, missions à faire défiler sur le côté, chacune avec ses logiciels branchés entre eux par des câbles, parcours à l'échelle du temps, réalisations, articles et 25 badges de certification qui dessinent le nombre 25. Beige, doré et noir, version anglaise. Aussi appelé site CV ou page personnelle.">
+<meta name="description" content="Mehdi Hamiche, ingénieur intégration MuleSoft chez 2PACE à Paris : API-led, CI/CD, MUnit, sécurité des API, Salesforce. 25 certifications Salesforce, MuleSoft et Informatica.">
+<meta name="theme-color" content="#E8DFD1">
+<link rel="canonical" href="https://mehdihamiche.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mehdihamiche.github.io/">
+<meta property="og:title" content="Mehdi Hamiche · Ingénieur intégration MuleSoft">
+<meta property="og:description" content="Intégrations MuleSoft et Salesforce de l'analyse du besoin à la mise en production. 25 certifications Salesforce, MuleSoft et Informatica.">
+<meta property="og:image" content="https://mehdihamiche.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mehdihamiche.github.io/assets/img/og.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mehdi Hamiche","jobTitle":"Ingénieur intégration MuleSoft","worksFor":{"@type":"Organization","name":"2PACE"},"address":{"@type":"PostalAddress","addressLocality":"Paris","addressCountry":"FR"},"url":"https://mehdihamiche.github.io/","email":"mailto:hamichemehdi0@gmail.com","alumniOf":{"@type":"CollegeOrUniversity","name":"Université Paris Cité"},"sameAs":["https://www.linkedin.com/in/mehdi-hamiche-a0a555232/","https://www.salesforce.com/trailblazer/mjav72jtfdceb8t0uc","https://github.com/MehdiHamiche"],"knowsAbout":["MuleSoft","API-led connectivity","RAML","DataWeave","MUnit","CI/CD","Salesforce","Apex","Agentforce","Informatica"]}
+</script>
+</head>
+<body>
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="Mehdi Hamiche"><img src="assets/img/mh.png" alt="" width="52" height="40"></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu" data-i18n="menu">Menu</button>
+  <nav id="menu">
+    <a href="#missions" data-i18n="nav3">Missions</a>
+    <a href="#profil" data-i18n="nav1">Profil</a>
+    <a href="#parcours" data-i18n="nav2">Parcours</a>
+    <a href="#projets" data-i18n="nav4">Réalisations</a>
+    <a href="#articles" data-i18n="nav7">Articles</a>
+    <a href="#certifications" data-i18n="nav5">Certifications</a>
+    <a href="#contact" data-i18n="nav6">Contact</a>
+  </nav>
+  <div class="top-end">
+    <a class="cv" href="assets/cv/CV_Mehdi_Hamiche.pdf" download data-i18n="cv">Télécharger le CV</a>
+    <button class="lang" id="lang" type="button">EN</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-top">
+    <div>
+      <h1>Mehdi Hamiche</h1>
+      <p class="role" data-i18n="role">Ingénieur intégration MuleSoft</p>
+    </div>
+    <div class="hero-r">
+      <p class="lead" data-i18n="lead">Je relie les logiciels d'une entreprise entre eux.</p>
+      <p class="links"><a href="mailto:hamichemehdi0@gmail.com" data-i18n="cta1">M'écrire</a><a href="https://www.linkedin.com/in/mehdi-hamiche-a0a555232/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.salesforce.com/trailblazer/mjav72jtfdceb8t0uc" target="_blank" rel="noopener">Trailblazer</a><a href="https://github.com/MehdiHamiche" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </div>
+  <div class="board" id="board">
+    <div class="node" id="n-src"><span class="tile"></span><span class="cap"></span></div>
+    <div class="node" id="n-hub"><span class="tile"></span><span class="cap"></span></div>
+    <div class="node" id="n-dst"><span class="tile"></span><span class="cap"></span></div>
+    <svg class="cables" id="cables" aria-hidden="true"></svg>
+    <div class="packs" id="packs" aria-hidden="true"></div>
+  </div>
+  <div class="choose"><p class="said" id="said" aria-live="polite"></p><button type="button" id="b-next" data-i18n="other">Un autre exemple</button><button type="button" class="pp" id="b-pause"></button></div>
+</section>
+
+<section class="missions" id="missions">
+  <div class="wrap strip-head">
+    <h2 data-i18n="h-missions">Missions</h2>
+    <div class="strip-nav"><button type="button" id="m-prev"></button><button type="button" id="m-next"></button></div>
+  </div>
+  <div class="strip" id="m-strip" tabindex="0"></div>
+  <div class="wrap"><div class="rail" aria-hidden="true"><i id="m-rail"></i></div></div>
+</section>
+
+<section class="profil" id="profil">
+  <div class="wrap">
+    <div class="who-am">
+      <h2 data-i18n="h-profil">Profil</h2>
+      <div class="say" data-i18n="intro">
+        <p>Je suis consultant chez 2PACE, à&nbsp;Paris. Je m'occupe d'un projet du début à la fin : comprendre le besoin, construire les échanges entre les logiciels, les tester et les mettre en service.</p>
+        <p>Avant MuleSoft, j'ai développé sur Salesforce. J'ai un Master MIAGE, à mi-chemin entre l'informatique et la gestion.</p>
+      </div>
+    </div>
+    <ul class="main-tools" id="main-tools"></ul>
+    <details class="all-tools" id="all-tools"><summary data-i18n="alltools">Tous les outils que j'utilise</summary><div class="tools" id="stack"></div></details>
+  </div>
+</section>
+
+<section class="parcours" id="parcours">
+  <div class="wrap">
+    <div class="h-row"><h2 data-i18n="h-parcours">Parcours</h2><p data-i18n="p-parcours"><i class="k today"></i>Aujourd'hui <i class="k work"></i>Le travail <i class="k study"></i>Les études</p></div>
+    <div class="years" id="timeline"></div>
+  </div>
+</section>
+
+<section class="projets" id="projets">
+  <div class="wrap strip-head">
+    <h2 data-i18n="h-projets">Réalisations techniques</h2>
+    <p data-i18n="p-projets">Applications et analyses de données développées pendant mon cursus à l'Université Paris Cité.</p>
+    <div class="strip-nav"><button type="button" id="s-prev" aria-label="Précédent"></button><button type="button" id="s-next" aria-label="Suivant"></button></div>
+  </div>
+  <div class="strip" id="strip" tabindex="0"></div>
+  <div class="wrap"><div class="rail" aria-hidden="true"><i id="rail"></i></div></div>
+</section>
+
+<section class="articles" id="articles">
+  <div class="wrap">
+    <h2 data-i18n="h-articles">Articles</h2>
+    <div class="arts" id="article-list"></div>
+  </div>
+</section>
+
+<section class="certs" id="certifications">
+  <div class="wrap certs-in">
+    <div class="fig" id="fig" role="img" aria-label="25"></div>
+    <div class="certs-txt">
+      <h2 data-i18n="h-certs">25 certifications</h2>
+      <p data-i18n="p-certs">20 Salesforce et MuleSoft, 5 Informatica. Celles de Salesforce se vérifient sur <a href="https://www.salesforce.com/trailblazer/mjav72jtfdceb8t0uc" target="_blank" rel="noopener">mon profil Trailblazer</a>.</p>
+      <div class="cert-list" id="cert-list"></div>
+    </div>
+  </div>
+  <div class="wrap trail">
+    <p><img src="assets/certs/double-star-ranger.png" alt="" width="96" height="60"><span data-i18n="ranger"><b>Double Star Ranger</b> sur Trailhead, avec 252 badges, 131&nbsp;575 points et 10 superbadges.</span></p>
+    <p><img src="assets/certs/fde-ready.png" alt="" width="62" height="72"><span data-i18n="fde"><b>FDE Ready Agentforce</b>, parcours Salesforce complété en 2026 : trois niveaux, un workshop de deux jours et un assignment final.</span></p>
+    <p><img src="assets/certs/agentblazer-legend.png" alt="" width="200" height="44"><span data-i18n="legend"><b>Agentblazer Legend 2026</b>, le plus haut niveau du programme Agentblazer.</span></p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 data-i18n="h-contact">Contact</h2>
+  <div class="mail-line">
+    <a class="mail" href="mailto:hamichemehdi0@gmail.com">hamichemehdi0@gmail.com</a>
+    <svg class="mail-cable" id="mail-cable" aria-hidden="true"></svg>
+  </div>
+  <div class="contact-end">
+    <button id="copy-mail" type="button" data-i18n="copy">Copier l'adresse</button>
+    <a href="assets/cv/CV_Mehdi_Hamiche.pdf" download data-i18n="cv">Télécharger le CV</a>
+    <a href="https://www.linkedin.com/in/mehdi-hamiche-a0a555232/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.salesforce.com/trailblazer/mjav72jtfdceb8t0uc" target="_blank" rel="noopener">Trailblazer</a>
+    <span data-i18n="foot1">Mehdi Hamiche, Paris, 2026</span>
+  </div>
+</section>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" aria-hidden="true">
+  <div class="d-top"><h2 id="d-title"></h2><button class="icon-btn" id="d-close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="d-scroll" id="d-scroll"></div>
+  <div class="d-nav"><button id="d-prev"></button><button id="d-next"></button></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/logos.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/data-en.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
